@@ -1,0 +1,18 @@
+{
+  "name": "pa-ready-assistant",
+  "version": "1.0.0",
+  "description": "Pennsylvania Smart Government Services Assistant",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "government",
+    "ai",
+    "assistant",
+    "pennsylvania"
+  ],
+  "author": "",
+  "license": "MIT"
+}
